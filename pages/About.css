@@ -1,0 +1,117 @@
+.about-container {
+  padding-top: 100px;
+  background: #e9f6ff; /* light sky background */
+  color: #03314b;
+  min-height: 100vh;
+}
+
+/* HERO */
+.about-hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about-hero h1 {
+  font-size: 50px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #0072ff, #00c6ff); /* blue gradient text */
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 20px;
+}
+
+.about-hero p {
+  width: 60%;
+  margin: 0 auto;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #295777;
+}
+
+/* MISSION */
+.about-mission {
+  text-align: center;
+  margin-top: 60px;
+  padding: 20px 40px;
+}
+
+.about-mission h2 {
+  font-size: 35px;
+  color: #0072ff;
+  margin-bottom: 15px;
+}
+
+.about-mission p {
+  width: 50%;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #3c6686;
+}
+
+/* GRID SECTION */
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 80px;
+}
+
+.about-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #d6e8ff;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.about-card:hover {
+  transform: translateY(-10px);
+  border-color: #00c6ff;
+  box-shadow: 0 14px 40px rgba(0, 114, 255, 0.2);
+}
+
+.about-card h3 {
+  font-size: 24px;
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 10px;
+}
+
+.about-card p {
+  font-size: 16px;
+  color: #476a86;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .about-hero p,
+  .about-mission p {
+    width: 80%;
+  }
+
+  .about-grid {
+    padding: 40px 24px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-hero h1 {
+    font-size: 36px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-hero p,
+  .about-mission p {
+    width: 100%;
+  }
+}
